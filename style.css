@@ -1,3 +1,108 @@
 * {
-  
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: serif;
+  color: #b10070;
+  background: linear-gradient(135deg, #fffbfd 0%, #ff8fc7 45%, #dabafe 100%);
+  min-height: 100vh;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 64px 24px 96px;
+}
+
+
+h1 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 20px;
+  color: black;
+}
+
+h3 {
+  font-weight: 200;
+  color:#6b7280;
+}
+h3, label {
+  font-family: sans-serif;
+  text-align: center;
+  margin: 1rem;
+}
+
+label {
+ gap: 3px;
+  color: black;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blut(15px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 5px 25px rgba(150, 120, 200, 0.15);
+  border-radius: 24px;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+
+.form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-card label {
+  display: block;
+  font-size: 1rem;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px 16px;
+  border-radius: 50rem;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  font-size: .75rem;
+
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(150, 120, 200, 0.15);
+}
+
+.filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+  margin-bottom: 5px;
+}
+
+#addBtn {
+  width: fit-content;
+  align-self: flex-start;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 25px;
+  color: white;
+  margin-top: 15px;
+  background: linear-gradient(135deg, #f0c1ff 0%, #ff8fc7 45%, #dabafe 100%);
+  cursor: pointer;
+}
+
+#taskList li {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: ;
 }
