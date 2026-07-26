@@ -4,14 +4,16 @@ A task manager built with vanilla JavaScript, HTML, CSS, and local storage. User
 
 How it Works
 
-Each task is stored as an object in a tasks array. Adding a task pulls from the form inputs, pushes a new object into the array, saves it to local storage, the re renders the list. A checkOverdue function runs before every render, comparing each deadline to today's date and automatically flipping the status to overdue. 
+Each task is stored as an object in a tasks array. Adding a task pulls from the form inputs, pushes a new object into the array, saves it to local storage, and then re-renders the list. A checkOverdue function runs before every render, comparing each deadline to today's date and automatically flipping the status to overdue. 
 
 
 Challenges
+
 The biggest challenge was variable naming consistency. Small typos like task vs tasks and status vs status caused silent bugs or console errors that took a while for me to debug. I approached it by reading error messages closely and checking every function line by line against the actual data. When I first started the project,  I had the right direction in mind for the logic and knew I needed an array to hold tasks, a function to add them, a function to update status, a function to check overdue tasks, and a function to filter. But I was having a hard time getting them to talk to each other. My array was named one thing and my function to render the task on the page didn't exist. I was calling a function without having the full logic written out, and the task list wasn't displaying on the page and I didn't understand why at first.
 
 With More Time
+
 I would add a button for editing and deleting tasks.
 
 
-Reflection
+
